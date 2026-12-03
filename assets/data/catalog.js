@@ -1,6 +1,6 @@
 globalThis.DENK172_DATA = {
   "format": "denk172-catalog/1",
-  "updatedAt": "2026-11-24T19:14:57.829Z",
+  "updatedAt": "2026-12-03T16:42:37.648Z",
   "publication": {
     "repo": "Denk172/Denk172-Mods-Web",
     "branch": "main",
@@ -595,15 +595,26 @@ globalThis.DENK172_DATA = {
         "cs": "",
         "en": ""
       },
-      "status": "wip",
-      "version": "",
+      "status": "unlisted",
+      "version": "0.1.27",
       "platform": "",
-      "url": "",
+      "url": "https://mods.paradoxplaza.com/mods/170556/Windows",
       "categoryIds": [
         "gameplay",
         "traffic"
       ],
-      "images": []
+      "images": [
+        {
+          "src": "assets/images/uploads/mods/trolleybuses/48b01888-953e-4aaa-95cd-e561cb80f9bc.png",
+          "caption": {
+            "cs": "Nahled",
+            "en": "Thumbnail"
+          },
+          "fit": "contain",
+          "width": 768,
+          "height": 768
+        }
+      ]
     }
   ],
   "announcements": [
